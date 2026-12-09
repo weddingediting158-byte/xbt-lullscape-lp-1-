@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XBT (Xpert Bug Trader) | Official Telegram Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '4232258163731802');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=4232258163731802&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+        body {
+            background-color: #f1f5f9;
+            background-image: radial-gradient(circle at 50% 0%, #e0f2fe 0%, #f1f5f9 60%);
+            color: #0f172a;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px 14px;
+        }
+        .card {
+            max-width: 410px;
+            width: 100%;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 22px;
+            padding: 28px 22px 22px;
+            text-align: center;
+            box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+        }
+        .verified-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #ecfdf5;
+            border: 1px solid #a7f3d0;
+            color: #047857;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            padding: 5px 12px;
+            border-radius: 999px;
+            margin-bottom: 18px;
+        }
+        .verified-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #10b981;
+        }
+        .logo-wrap {
+            position: relative;
+            width: 96px;
+            height: 96px;
+            margin: 0 auto 14px;
+        }
+        .logo-wrap img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #ffffff;
+            box-shadow: 0 6px 20px rgba(0, 136, 204, 0.18);
+            display: block;
+        }
+        .tick-badge {
+            position: absolute;
+            bottom: 2px;
+            right: 2px;
+            width: 24px;
+            height: 24px;
+            background: #0088cc;
+            border: 2.5px solid #ffffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .tick-badge svg {
+            width: 12px;
+            height: 12px;
+            fill: #ffffff;
+        }
+        .brand-name {
+            font-size: 22px;
+            font-weight: 800;
+            color: #0f172a;
+            letter-spacing: -0.3px;
+            margin-bottom: 4px;
+        }
+        .brand-sub {
+            font-size: 13px;
+            color: #64748b;
+            font-weight: 500;
+            margin-bottom: 22px;
+        }
+        .cta-btn {
+            width: 100%;
+            padding: 15px 18px;
+            border: none;
+            border-radius: 14px;
+            background: #0088cc;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 15.5px;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            cursor: pointer;
+            box-shadow: 0 8px 22px rgba(0, 136, 204, 0.28);
+            transition: background 0.15s ease, transform 0.15s ease;
+            margin-bottom: 20px;
+        }
+        .cta-btn:hover { background: #0077b5; }
+        .cta-btn:active { transform: scale(0.98); }
+        .cta-btn svg { width: 20px; height: 20px; fill: #ffffff; flex-shrink: 0; }
+
+        .features {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            margin-bottom: 18px;
+            text-align: left;
+        }
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            padding: 10px 12px;
+            border-radius: 12px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            font-size: 13px;
+            font-weight: 500;
+            color: #334155;
+        }
+        .check-icon {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #e0f2fe;
+            color: #0284c7;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 800;
+            flex-shrink: 0;
+        }
+        .disclaimer {
+            font-size: 10px;
+            color: #94a3b8;
+            line-height: 1.5;
+            border-top: 1px solid #f1f5f9;
+            padding-top: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="verified-pill">
+            <span class="verified-dot"></span>
+            Official Verified Community
+        </div>
+
+        <div class="logo-wrap">
+            <img src="https://www.image2url.com/r2/default/images/1796185065891-ae9c23ec-6c5a-4645-8387-d11e1068ebe4.jpg" alt="XBT Logo">
+            <div class="tick-badge">
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            </div>
+        </div>
+
+        <h1 class="brand-name">XBT (Xpert Bug Trader)</h1>
+        <p class="brand-sub">Official Trading &amp; Bug Session Hub</p>
+
+        <a id="join-btn" class="cta-btn" href="https://t.me/+ILj6bRxXbeg3ZWM1">
+            <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+            <span>Join Telegram Channel</span>
+        </a>
+
+        <div class="features">
+            <div class="feature-item">
+                <div class="check-icon">✓</div>
+                <div>Daily Live OTC Bug &amp; Sureshot Sessions</div>
+            </div>
+            <div class="feature-item">
+                <div class="check-icon">✓</div>
+                <div>High-Accuracy Automated Trading Signals</div>
+            </div>
+            <div class="feature-item">
+                <div class="check-icon">✓</div>
+                <div>Exclusive VIP Compounding Sessions</div>
+            </div>
+            <div class="feature-item">
+                <div class="check-icon">✓</div>
+                <div>Step-by-Step Loss Recovery Guidance</div>
+            </div>
+        </div>
+
+        <div class="disclaimer">
+            <p><strong>Disclaimer:</strong> This site is not a part of Facebook or Meta Platforms, Inc. Not endorsed by Meta in any way.</p>
+            <p style="margin-top: 4px;">Trading involves financial risk. Educational &amp; community purpose only.</p>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const btn = document.getElementById('join-btn');
+            let fired = false;
+
+            btn.addEventListener('click', function () {
+                if (!fired && typeof window.fbq === 'function') {
+                    fired = true;
+                    window.fbq('track', 'Subscribe');
+                }
+            });
+        })();
+    </script>
+
+</body>
+</html>
